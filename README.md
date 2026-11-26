@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ruba Saleem
 
-<!--
-**Ruba9099/ruba9099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Solution Engineer | AI Developer**
 
-Here are some ideas to get you started:
+I build AI voice agents, multi-agent systems, and FastAPI backends that turn business problems into working solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![View My Portfolio](https://img.shields.io/badge/View_My_Portfolio-4cc9ff?style=for-the-badge&logo=google-chrome&logoColor=070b18)](https://ruba9099.github.io/)
+
+## Projects
+
+- AI voice agents and conversational systems
+- Multi-agent workflows and automation
+- Backend APIs with FastAPI and Docker
+- Solutions combining engineering with a finance background
